@@ -5,7 +5,7 @@
 Portail interne qui centralise les candidatures de plusieurs écoles et les synchronise avec Salesforce.
 Chaque administrateur ne voit que son école ; l'administrateur groupe voit tout et pousse les candidats en Leads.
 
-[![CI](https://github.com/Lachetquentin/admissions-hub/actions/workflows/ci.yml/badge.svg)](https://github.com/Lachetquentin/admissions-hub/actions/workflows/ci.yml)
+[![CI](https://github.com/QuentinPN/admissions-hub/actions/workflows/ci.yml/badge.svg)](https://github.com/QuentinPN/admissions-hub/actions/workflows/ci.yml)
 
 **Démo : <https://admissions-hub.onrender.com>** — `groupe@admissions.test` / `admissions-demo`
 (ou `esc@`, `iin@`, `eda@admissions.test` pour un admin d'école). Salesforce y est désactivé ;

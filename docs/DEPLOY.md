@@ -13,7 +13,7 @@ and sync answers 503. No Salesforce secret ever goes to the demo.
 
 ## Deploy
 
-1. Render dashboard → **New → Blueprint** → pick `Lachetquentin/admissions-hub` → **Apply**.
+1. Render dashboard → **New → Blueprint** → pick `QuentinPN/admissions-hub` → **Apply**.
 2. Wait for the three resources (the API waits for the database; the seed runs on the first start).
 3. If Render gave the services other URLs than `admissions-hub.onrender.com` /
    `admissions-hub-api.onrender.com` (name already taken), update:

@@ -5,7 +5,7 @@
 Internal portal that gathers the applications of several schools and syncs them with Salesforce.
 Each school administrator only sees their own school; the group administrator sees everything and pushes candidates to Salesforce as Leads.
 
-[![CI](https://github.com/Lachetquentin/admissions-hub/actions/workflows/ci.yml/badge.svg)](https://github.com/Lachetquentin/admissions-hub/actions/workflows/ci.yml)
+[![CI](https://github.com/QuentinPN/admissions-hub/actions/workflows/ci.yml/badge.svg)](https://github.com/QuentinPN/admissions-hub/actions/workflows/ci.yml)
 
 **Demo: <https://admissions-hub.onrender.com>** — `groupe@admissions.test` / `admissions-demo`
 (or `esc@`, `iin@`, `eda@admissions.test` for a school administrator). Salesforce is disabled there;
